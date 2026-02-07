@@ -1,0 +1,55 @@
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to right, #8e2de2, #206582);
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+#container1,
+#container2 {
+  background-color: rgb(61, 236, 255);
+  width: 400px;
+  height: 450px;
+  padding: 10px;
+  margin: 10px 20px 5px 20px; 
+  border: 5px solid black;
+}
+
+.draggable {
+  cursor: move;
+}
+
+.dragged {
+  opacity: 0.5;
+}
+
+button {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  border-radius: 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+p {
+  text-align: center;
+  font-size: large;
+  color: rgb(233, 218, 218);
+}
